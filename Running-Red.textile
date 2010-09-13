@@ -37,7 +37,7 @@ Navigate to the Red-herring folder on the command line and run @rackup@. To chec
 
 h3. "Help! Nothing Happened!"
 
-Make sure you have at least v4.1.5 of %{color:#C80404}Red% by running @sudo gem install red@. You may need to run @gem update --system@ to get things working properly.  Red-herring also may require that you gem install @newgem@ and @cucumber@. Be sure to run @gem cleanup@ after you're finished installing.
+Make sure you have at least v4.1.7 of %{color:#C80404}Red% by running @sudo gem install red@. You may need to run @gem update --system@ to get things working properly.  Red-herring also may require that you gem install @newgem@ and @cucumber@. Be sure to run @gem cleanup@ after you're finished installing.
 
 h1. Using Rails
 
