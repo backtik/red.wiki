@@ -39,7 +39,7 @@ h3. In @application.red@:
 
 h3. Rackup
 
-Navigate to the Red-herring folder on the command line and run @rackup@. Your %{color:#C80404}Red% application should be running at @localhost:9292@.
+Navigate to the Red-herring folder on the command line and run @rackup@. Visit your %{color:#C80404}Red% application by visiting @localhost:9292@ in your browser.
 
 h3. "Help! It broke!"
 
