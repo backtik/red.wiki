@@ -2,13 +2,13 @@ h1. Rails
 
 You can run %{color:#C80404}Red% in Rails by following the instructions in the "Red for Rails Tutorial.":http://github.com/backtik/red/wikis/tutorial-red-for-rails
 
-h2. Red-Herring
+h1. Red-Herring
 
 Red-herring is a super-lightweight runner built on top of Rack that serves Rubyish formats like Haml, Sass, and %{color:#C80404}Red%.
 
 To get Red-herring running, go to the "github page":http://github.com/backtik/red-herring/tree/master and click the *Download* button. Navigate into the folder that's downloaded and create two files, e.g. @example.html@ and @application.red@.
 
-h3. In @example.html@:
+h2. In @example.html@:
 
 <pre>
   <html>
@@ -35,7 +35,7 @@ h3. In @application.red@:
   end
 </pre>
 
-h3. Rackup
+h2. Rackup
 
 Navigate to the Red-herring folder on the command line and run @rackup@. To check your %{color:#C80404}Red% application, visit @http://localhost:9292/example.html@ in your browser and shift-click the red box.
 
