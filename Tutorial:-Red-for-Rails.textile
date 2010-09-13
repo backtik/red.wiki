@@ -16,9 +16,7 @@ The @public/javascripts/red@ folder is where you keep your @.red@ application fi
 
 h2. @public/javascripts/red/lib@
 
-Using @require@ statements in %{color: #C80404}Red% allows you to write your own libraries and access them dynamically from your @.red@ application files in the @public/javascripts/red@ folder.  To load the "Redshift DOM scripting library":http://github.com/backtik/redshift , add @require 'redshift'@ to the top of your @.red@ application file.  To load a library located at @public/javascripts/red/lib/my_library.red@, add @require 'lib/my_library'.
-
-If you get the urge to spread your @.red@ files across six dozen directories in your @red@ folder, %{color: #C80404}Red% will oblige you by creating six dozen @javascripts@ directories to match: the file @public/javascripts/red/a/b/c.red@, for instance, will generate @public/javascripts/a/b/c.js@.
+Using @require@ statements in %{color: #C80404}Red% allows you to write your own libraries and access them dynamically. To load the "Redshift DOM scripting library":http://github.com/backtik/redshift , add @require 'redshift'@ to the top of your @.red@ application file.  To load a library located at @public/javascripts/red/lib/my_library.red@, add @require 'lib/my_library'.
 
 h1. The Command-Line Executable @red@ in Rails
 
