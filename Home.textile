@@ -50,7 +50,7 @@ For comparison, execute @ruby test.red@ on the command line, and you'll find the
 
 h2. %{color:#C00}Red% for Rails
 
-%{color:#C00}Red% integrates seamlessly with Rails.  Check out the [[Tutorial: Red for Rails]], or navigate to your project and run:
+%{color:#C00}Red% integrates seamlessly with Rails.  Check out the "Red for Rails Tutorial":http://github.com/backtik/red/wikis/tutorial-red-for-rails, or navigate to your project and run:
 
 <pre>
 red -r
