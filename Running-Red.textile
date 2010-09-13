@@ -24,7 +24,7 @@ h2. In @example.html@:
 h3. In @application.red@:
 
 <pre>
-  require 'redshift.rb'
+  require 'redshift'
 
   UserEvents.define(:shift_click, :base => 'click', :condition => proc {|elem,event| event.shift? })
 
