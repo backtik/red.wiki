@@ -1,7 +1,3 @@
-h1. Rails
-
-You can run %{color:#C80404}Red% in Rails by following the instructions in the "Red for Rails Tutorial.":http://github.com/backtik/red/wikis/tutorial-red-for-rails
-
 h1. Red-Herring
 
 Red-herring is a super-lightweight runner built on top of Rack that serves Rubyish formats like Haml, Sass, and %{color:#C80404}Red%.
@@ -25,7 +21,7 @@ h3. In @application.red@:
 
 <pre>
   require 'redshift'
-
+  
   UserEvents.define(:shift_click, :base => 'click', :condition => proc {|elem,event| event.shift? })
 
   Document.ready? do
@@ -37,8 +33,20 @@ h3. In @application.red@:
 
 h2. Rackup
 
-Navigate to the Red-herring folder on the command line and run @rackup@. To check your %{color:#C80404}Red% application, visit @http://localhost:9292/example.html@ in Firefox and shift-click the red box.
+Navigate to the Red-herring folder on the command line and run @rackup@. To check your %{color:#C80404}Red% application, visit @http://localhost:9292/example.html@ in Firefox or Safari and shift-click the red box.
 
 h3. "Help! Nothing Happened!"
 
 Make sure you have at least v4.1.5 of %{color:#C80404}Red% by running @sudo gem install red@. You may need to run @gem update --system@ to get things working properly.  Red-herring also may require that you gem install @newgem@ and @cucumber@. Be sure to run @gem cleanup@ after you're finished installing.
+
+h1. Rails
+
+You can install %{color:#C80404}Red% in Rails by following the instructions in the "Red for Rails Tutorial.":http://github.com/backtik/red/wikis/tutorial-red-for-rails
+
+To set up the above application in your Rails application, change the @<script>@ tag in the HTML file you're serving to:
+
+<pre>
+  <script type="text/javascript" src="/javascripts/application.js" charset="utf-8"></script>
+</pre>
+
+Put the %{color:#C80404}Red% code above into the file @public/javascripts/red/application.red@. To check your application, start up your Rails server and visit the HTML file you're serving in Firefox or Safari and shift-click the red box. 
