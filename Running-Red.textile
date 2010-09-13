@@ -26,7 +26,7 @@ h3. In @application.red@:
 <pre>
   require 'redshift.rb'
 
-  UserEvents.define(:shift_click, :base => 'click', :condition => proc {|element,event| event.shift? })
+  UserEvents.define(:shift_click, :base => 'click', :condition => proc {|elem,event| event.shift? })
 
   Document.ready? do
     Document['#example_div'].listen(:shift_click) do |element,event|
