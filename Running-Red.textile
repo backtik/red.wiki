@@ -1,0 +1,46 @@
+h1. Rails
+
+You can run %{color:#C80404}Red% in Rails by following the instructions in the "Red for Rails Tutorial.":http://github.com/backtik/red/wikis/tutorial-red-for-rails
+
+h2. Red-Herring
+
+Red-herring is a super-lightweight runner built on top of Rack that serves Rubyish formats like Haml, Sass, and %{color:#C80404}Red%.
+
+To get Red-herring running, go to the "github page":http://github.com/backtik/red-herring/tree/master and click the *Download* button. Navigate into the folder that's downloaded and create two files, e.g. @example.html@ and @application.red@.
+
+h3. @example.html@
+
+<pre>
+  <html>
+    <head>
+      <script type="text/javascript" src="/application.red" charset="utf-8"></script>
+    </head>
+    <body>
+      <div id="example_div" style="width:100px;height:100px;background:#C80404"></div>
+    </body>
+  </html>
+</pre>
+
+h3. @application.red@
+
+<pre>
+  require 'redshift.rb'
+
+  Document.ready? do
+    condition = proc {|element,event| event.shift? }
+
+    UserEvents.define(:shift_click, :base => 'click', :condition => condition)
+
+    Document['#example_div'].listen(:shift_click) do |element,event|
+      puts "%s was shift-clicked" % element.inspect
+    end
+  end
+</pre>
+
+h3. Rackup
+
+Navigate to the Red-herring folder on the command line and run @rackup@. Your %{color:#C80404}Red% application should be running at @localhost:9292@.
+
+h3. "Help! It broke!"
+
+Make sure you have at least v4.1.5 of %{color:#C80404}Red% by running @sudo gem install red@. You may need to run @gem update --system@ to get things working properly.  Red-herring also may require that you gem install @newgem@ and @cucumber@. Be sure to run @gem cleanup@ after you're finished installing.
