@@ -8,7 +8,7 @@ Red-herring is a super-lightweight runner built on top of Rack that serves Rubyi
 
 To get Red-herring running, go to the "github page":http://github.com/backtik/red-herring/tree/master and click the *Download* button. Navigate into the folder that's downloaded and create two files, e.g. @example.html@ and @application.red@.
 
-h3. @example.html@
+h3. In @example.html@:
 
 <pre>
   <html>
@@ -21,7 +21,7 @@ h3. @example.html@
   </html>
 </pre>
 
-h3. @application.red@
+h3. In @application.red@:
 
 <pre>
   require 'redshift.rb'
