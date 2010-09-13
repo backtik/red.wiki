@@ -1,0 +1,5 @@
+h1. Q: How close is %{color:#C00}Red% to Ruby?
+
+A: Close enough. Every Ruby construct that is 1) _meaningful in a browser environment_ and 2) _practical to implement_ has been added to %{color:#C00}Red%.
+
+In addition to Ruby's useful control structures and syntax, %{color:#C00}Red%'s source library contains most of the classes and methods of Ruby's core library.  Check the "documentation":http://red-js.rubyforge.org/red/rdoc/ for details on specific classes and methods.  Check the "tickets at Lighthouse":http://jessesielaff.lighthouseapp.com/projects/15182-red/tickets?q=all  for details on known issues.
