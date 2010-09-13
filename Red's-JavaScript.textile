@@ -4,4 +4,4 @@ To maximize download speed, %{color:#C00}Red% produces as little JavaScript as p
 
 h1. Can I Use Other %{color:#C00}Red% Libraries in my Application?
 
-Yes you can!  In fact, you'll have to, since Ruby doesn't provide any kind of browser handling.  There's a project underway that aims to port MooTools to a %{color:#C00}Red%-friendly format, so this won't be a problem for long.
+Yes you can!  In fact, %{color: #C80404}Red% now has a standard library for DOM scripting called "Redshift":http://github.com/backtik/redshift , which you can access by adding @require 'redshift'@ to the top of your @.red@ application files.  Similarly, you can use @require@ statements with local pathnames to load any @.red@ file.
