@@ -1,0 +1,7 @@
+h1. What does %{color:#C00}Red% actually produce?
+
+To maximize download speed, %{color:#C00}Red% produces as little JavaScript as possible.  When your Ruby code compiles, %{color:#C00}Red% adds to the final output only the Ruby methods that you've used.  The result is a single JavaScript file with your custom code at the bottom and the portion of the Ruby source library needed to make it run.  The entire library is currently around 70k uncompressed, but you'd have to use _every Ruby method available_ to achieve that size; a more typical application will result in about *20-30k* of Ruby-enabling JavaScript being included in your file.
+
+h1. Can I Use Other %{color:#C00}Red% Libraries in my Application?
+
+Yes you can!  In fact, you'll have to, since Ruby doesn't provide any kind of browser handling.  There's a project underway that aims to port MooTools to a %{color:#C00}Red%-friendly format, so this won't be a problem for long.
