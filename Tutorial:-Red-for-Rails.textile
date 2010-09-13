@@ -18,6 +18,7 @@ h2. @public/javascripts/red/lib@
 
 Using @require@ statements in %{color: #C80404}Red% allows you to write your own libraries and access them dynamically. To load the "Redshift DOM scripting library":http://github.com/backtik/redshift , add @require 'redshift'@ to the top of your @.red@ application file.  To load a library located at @public/javascripts/red/lib/my_library.red@, add @require 'lib/my_library'.
 
+
 h1. The Command-Line Executable @red@ in Rails
 
 When you work outside of a Rails project, creating @filename.red@ and running @red filename@ will create a file in the same directory called @filename.js@.  The same command from within the root of your Rails project will convert the file @public/javascripts/red/filename.red@ into @public/javascripts/filename.js@.
