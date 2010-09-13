@@ -1,0 +1,23 @@
+h1. The @r@ is for Rails in @red -r@
+
+To start turning your JavaScript %{color: #C00}Red%, navigate to the root directory of your Rails project and execute @red -r@.
+
+This accomplishes two things:
+# it builds the %{color: #C00}Red% plugin into @vendor/plugins/red@;
+# it creates the @public/javascripts/red@ folder.
+
+h2. @vendor/plugins/red@
+
+Since the nuts and bolts of %{color: #C00}Red% hide in your gem folders, @vendor/plugins/red@ contains only one tiny, powerful file: @init.rb@, which tells Rails that %{color: #C00}Red% is writing your JavaScript from now on.
+
+h2. @public/javascripts/red@
+
+The @public/javascripts/red@ folder is where you keep your @.red@ files.  In development mode, every time you update a @.red@ file and make a server request, %{color: #C00}Red% generates a new @.js@ file in @public/javascripts@.  In production mode, each @.js@ file is generated once and only once, upon the first request after server startup.
+
+h2. @public/javascripts/red/foo@
+
+If you get the urge to spread your @.red@ files across six dozen directories in your @red@ folder, %{color: #C00}Red% will oblige you by creating six dozen @javascripts@ directories to match: the file @public/javascripts/red/a/b/c.red@, for instance, will generate @public/javascripts/a/b/c.js@.
+
+h1. The Command-Line Executable @red@ in Rails
+
+When you work outside of a Rails project, creating @filename.red@ and running @red filename@ will create a file in the same directory called @filename.js@.  The same command from within the root of your Rails project will convert the file @public/javascripts/red/filename.red@ into @public/javascripts/filename.js@.
